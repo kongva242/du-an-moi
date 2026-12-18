@@ -1,0 +1,5 @@
+file:/root/.gitconfig	user.name=Nguyen Van B
+file:/root/.gitconfig	user.email=Kongva242@gmail.com
+file:/root/.gitconfig	init.defaultbranch=main
+file:/root/.gitconfig	core.editor=nano
+file:/root/.gitconfig	core.autocrlf=input
